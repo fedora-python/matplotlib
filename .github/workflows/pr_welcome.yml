@@ -16,7 +16,7 @@ jobs:
       issues: write
       pull-requests: write
     steps:
-      - uses: plbstl/first-contribution@7c31f41b0e7a70adfcae06cf964679f61af6780b  # v4.3.0
+      - uses: plbstl/first-contribution@e656984b005c62932a092cade5663634f185b705  # v4.4.0
         with:
           labels: first-contribution
           pr-opened-msg: >+
